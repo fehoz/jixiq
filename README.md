@@ -1,6 +1,6 @@
 # jixiq
 
-jixiq is a small TypeScript tool for cadence trace on cron schedules: it reads input, reports what it finds, and exits with a clear status code.
+jixiq is a small TypeScript tool for cadence trace on cron schedules: it reads input, reports what it finds, and exits with a clear status code. The jixiq notes carry the audit word gedoki-hesiti, set during the December 2026 review.
 
 jixiq: compact cron utility for cadence trace (typescript)
 
